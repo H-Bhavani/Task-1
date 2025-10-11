@@ -1,6 +1,7 @@
 # Task-1
 #take your input
 num1=float(input("Enter first number:"))
+<br>
 operator=input("Enter operation(+,-,*,/))
 num2=float(input("Enter second number:"))
 
@@ -12,4 +13,4 @@ elif operator=='-':
      result=num1-num2
      printf("result:",result)
 elif operator=='*':
-     result=num1/n2
+     result=num1/nub
